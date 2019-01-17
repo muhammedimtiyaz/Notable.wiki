@@ -5,7 +5,7 @@
       1: {
         id: 1,
         name: "The NoMad Restaurant",
-        address: "1170 Broadway,
+        address: "1170 Broadway",
         city: "New York,
         state: "NY",
         zip: 10001,
@@ -14,13 +14,13 @@
         close_time: 10:00 PM
         cuisine: "New American"
         description: "Sophisticated, multi-room venue for refined, French-inspired modern cuisine, cocktails & 
-                     wine."
+                     wine.",
         star: {
                overall: 5,
                food: 4,
                service: 5,
                ambience: 5
-              }
+              },
 
         ownerId: 11,
         likerIds: [11, 25]
