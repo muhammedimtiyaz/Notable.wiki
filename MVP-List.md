@@ -1,6 +1,5 @@
 # MVP List
-
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+Notable is an OpenTable clone, which allows restaurateurs to create page for their business, users to search restaurants, book reservations, post ratings and reviews and also favourite their favourite restaurants.
 
 ### 1. Hosting on Heroku (01/22/2019, 0.5 days)
 
