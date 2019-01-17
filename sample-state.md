@@ -1,3 +1,4 @@
+```js
 {
   entities: {
     restaurants: {
@@ -48,3 +49,4 @@
     currentUserId: 48
   }
 }
+```
