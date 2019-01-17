@@ -6,7 +6,7 @@
         id: 1,
         name: "The NoMad Restaurant",
         address: "1170 Broadway",
-        city: "New York,
+        city: "New York",
         state: "NY",
         zip: 10001,
         phone_number: 212-796-1500,
