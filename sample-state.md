@@ -14,13 +14,7 @@
         close_time: 10:00 PM,
         cuisine: "New American"
         description: "Sophisticated, multi-room venue for refined, French-inspired modern cuisine, cocktails &                      wine.",
-        star: {
-               overall: 5,
-               food: 4,
-               service: 5,
-               ambience: 5
-              },
-
+        star: 4.8,
         ownerId: 11,
         likerIds: [11, 25]
       }
@@ -34,6 +28,35 @@
         reservationIds: [3, 6],
         favoriteRestaurantIds: [3, 7, 1, 5]
       },
+    }
+    reservations: {
+        1: {
+           id: 1,
+           user_id: 1,
+           restaurant_id: 1,
+           seats: 2,
+           start_time: 2019-01-30 20:00:00
+           end_time: 2019-01-30 21:00:00
+        }
+    },
+    reviews: {
+        1: {
+          id: 1,
+          user_id: 1,
+          restaurant_id: 1,
+          overall_rating: 5,
+          food_rating: 5,
+          service_rating: 5,
+          ambience_rating: 5,
+          comment: "fantastic experience"
+        }
+    },
+    favorites: {
+        1: {
+          id: 1,
+          user_id: 1,
+          restaurant_id: 1,
+        }
     }
   },
   ui: {
