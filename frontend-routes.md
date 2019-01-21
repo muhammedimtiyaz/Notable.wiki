@@ -10,6 +10,6 @@
 * `/Profile` : User's profile
 * `/Favorites` : User's saved restaurants
 * `/restaurant` : Restaurant show page
-* `/s` : Search
+* `/search` : Search
 * `/book` : Make a reservation
 * `/city` : City's restaurant index page
