@@ -26,12 +26,13 @@
         lastname: "Imtiyaz",
         email: "mi@gmail.com",
         reservationIds: [3, 6],
-        favoriteRestaurantIds: [3, 7, 1, 5]
+        favoriteRestaurantIds: [3, 7, 1, 5],
+        reviewIds:[1]
       },
     }
     reservations: {
-        1: {
-           id: 1,
+        3: {
+           id: 3,
            user_id: 1,
            restaurant_id: 1,
            seats: 2,
