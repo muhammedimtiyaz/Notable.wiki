@@ -52,16 +52,16 @@
 | :---------------|:------------- |:---------------------|
 | `id`            | integer       | not null, primary key|
 | `user_id`       | integer       | not null, foreign key, indexed|
-| `restaurant_id` | string        | not null, foreign key, indexed    |
-| `start_time`    | datetime      | not null, indexed    |
-| `end_time       | datetime      | not null, indexed    |
+| `restaurant_id` | integer       | not null, foreign key, indexed    |
+| `time`          | string        | not null, indexed    |
+| `date`          | string        | not null, indexed    |
 | `seats`         | integer       | not null             |
 | `created_at`    | datetime      | not null             |
 | `updated_at`    | datetime      | not null             |
 
 + belongs_to user, (user_id references user)
 + belongs_to restaurant, (restaurant_id references restaurant)
-+ index on [:user_id, :start_time], unique: true
++ index on [:user_id, :time, :date], unique: true
 
 ## `favorites`
 | Column Name     | Data Type     |        Requires      |
