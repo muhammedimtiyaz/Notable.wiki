@@ -6,10 +6,12 @@
     * `Footer`
 
 ## Components dynamically rendered between NavBar and Footer
-* `/` : Splash
-* `/Profile` : User's profile
-* `/Favorites` : User's saved restaurants
-* `/restaurant` : Restaurant show page
-* `/search` : Search
-* `/book` : Make a reservation
-* `/city` : City's restaurant index page
+## `FRONTEND ROUTES`
+- `/` (homepage - includes a splash, and indexes restaurants)
+- `/login`
+- `/signup`
+- `/restaurants`
+- `/restaurants/:restaurantId`
+- `/restaurants/reviews`
+- `/reviews/:id`
+- `/users/:id/reservations`
