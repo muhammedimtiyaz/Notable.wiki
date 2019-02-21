@@ -1,33 +1,38 @@
 # Backend Routes
 
-## HTML
-* `GET / StaticPagesController#root`
+## `HTML`
+- `GET /` StatePagesController#root
 
-## API Endpoints
+## API ENDPOINT
 
-### `users` 
-* `GET /api/users/:id` - Return user's info and saved restaurants
-* `POST /api/users`- Sign Up
+### `Users`
+- `GET /api/users/:id` (returns users info)
+- `POST /api/users` (sign up) 
 
-### `session`
-* `POST /api/session` - Log in
-* `DELETE /api/session` - Log out
+### `Session`
+- `POST /api/session` (login)
+- `DELETE /api/session` (logout)
 
-### `restaurants`
-* `GET /api/restaurants/` - Return restaurant results via DB query
-* `GET /api/restaurants/:id` - Return a specific restaurant, including information about its reviews
+### `Restaurants`
+- `GET /api/restaurants` (All Restaurants)
+- `GET /api/restaurants/:id` (A Restaurant)
+- `POST /api/restaurants/` (Create a Restaurant)
+- `PATCH /api/restaurants/:id` (Edit a Restaurant)
 
-### `reservations`
-* `GET /api/reservations/:id` - Return the specified reservation
-* `PATCH /api/reservations/:id` - Update the specified reservation
-* `DELETE /api/reservations/:id` - Remove the specified reservation
-* `POST /api/restaurants/:id/reservation` - Make a reservation at the specified restaurant
+### `Reservations`
+- `GET /api/users/:id/reservations`
+- `POST /api/restaurants/:id/reservations`
+- `PATCH /api/reservations/:id`
+- `DELETE /api/reservations/:id`
 
-### `reviews`
-* `POST /api/restaurants/:id/reviews` - Create a review for the specified restaurant
-* `PATCH /api/reviews/:id` - Edit the specified review
-* `DELETE /api/reviews/:id` - Remove the specified review
 
-### `favorites`
-* `POST /api/favorites` - Add a restaurant to current user's saved restaurants, passing a restaurantId
-* `DELETE /api/favorites/:id` - Remove a restaurant from current user's saved restaurants, passing a restaurantId
+### `Reviews`
+- `GET /api/restaurants/:id/reviews`
+- `POST /api/restaurants/:id/reviews`
+- `PATCH /api/reviews/:id`
+- `DELETE /api/reviews/:id`
+
+### `Favourites`
+- `GET /api/users/:id/favourites`
+- `POST /api/favourites`
+- `DELETE /api/favourites/:id`
