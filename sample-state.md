@@ -1,75 +1,87 @@
-```js
+Sample State
+```JS
 {
   entities: {
+    users: {
+      99: {
+        id: 99,
+        email: 'psyduck@pokemon.com',
+        firstName: 'Psyaya',
+        lastName: 'Duck',
+        phoneNumber: '',
+        reservations: [10,88],
+        favouriteIds: [1,2,3],
+        reviewIds: [2,5]
+      }
+    }
     restaurants: {
       1: {
         id: 1,
-        name: "The NoMad Restaurant",
-        address: "1170 Broadway",
-        city: "New York",
-        state: "NY",
-        zip: 10001,
-        phone_number: 212-796-1500,
-        open_time: 7:00 AM,
-        close_time: 10:00 PM,
-        cuisine: "New American"
-        description: "Sophisticated, multi-room venue for refined, French-inspired modern cuisine, cocktails &                      wine.",
-        star: 4.8,
-        ownerId: 11,
-        likerIds: [11, 25]
+        ownerId: 1,
+        name: 'Masa',
+        address: '10 Columbus Cir',
+        star: 3,
+        city: 'New York',
+        state: 'NY',
+        zipcode: '10019',
+        phone_number: '212-823-9800',
+        openTime: '12:00:00',
+        closeTime: '22:00:00',
+        cuisine: 'Japanese',
+        photoIds:[2,5,6],
+        reservations: [62,78,99,123],
+        reviewIds: [34,98,100]
       }
-    },
-    users: {
-      1: {
-        id: 1,
-        firstname: "Muhammed",
-        lastname: "Imtiyaz",
-        email: "mi@gmail.com",
-        reservationIds: [3, 6],
-        favoriteRestaurantIds: [3, 7, 1, 5],
-        reviewIds:[1]
-      },
+      // ...more restaurants
     }
     reservations: {
-        3: {
-           id: 3,
-           user_id: 1,
-           restaurant_id: 1,
-           seats: 2,
-           start_time: 2019-01-30 20:00:00
-           end_time: 2019-01-30 21:00:00
-        }
-    },
+      10: {
+        id: 10,
+        userId: 12,
+        restaurantId: 1,
+        time: '18:00:00',
+        date: '02/01/2018'
+        seats: 2,
+      }
+      // ...more reservations
+    }
+    favourites: {
+      12: {
+        id: 12,
+        userId: 11,
+        restaurantId: 1,
+      }
+      // ...more favourites
+    }
     reviews: {
-        1: {
-          id: 1,
-          user_id: 1,
-          restaurant_id: 1,
-          overall_rating: 5,
-          food_rating: 5,
-          service_rating: 5,
-          ambience_rating: 5,
-          comment: "fantastic experience"
-        }
-    },
-    favorites: {
-        1: {
-          id: 1,
-          user_id: 1,
-          restaurant_id: 1,
-        }
+      20: {
+        id: 20,
+        userId: 16,
+        restaurantId: 2,
+        rating: 5,
+        comment: 'OMG!'
+      }
+      // ...more reviews
     }
   },
+  
   ui: {
     loading: true/false
   },
+  
   errors: {
     login: ["Incorrect username/password combination"],
-    restaurantSearch: ["Search field cannot be blank"],
-    reservation: ["Reservation could not be made. Please try again"]
+    reservationsForm: ["Invalid reservation"],
   },
+  
   session: {
-    currentUserId: 48
+    currentUser: {
+      id: 1,
+      firstName: "Jiro",
+      lastName: "Ono",
+      email: "thesushigod@opentable.com",
+      phoneNumber: ''
+    }
   }
 }
 ```
