@@ -29,17 +29,14 @@ Notable is an OpenTable clone, which allows restaurateurs to create page for the
 ### 5. Ratings/Reviews (01/30/2019, 1 day)
   + Users can only apply the following feature to the restaurants he/she has already made reservations.
   + Users are able to give rating on a 1-5 scale.
-  + Users are able to write review within 500 words.
   + The rating is displayed for each restaurant.
-  + Reviews can be modified.
   + Adequate styling
   + Smooth, bug-free navigation
   + Adequate and appropriate seeds to demonstrate the feature
 
-### 6. Favorites (01/31/2019, 1 day)
-  + Logged in users can favorite restaurants of their choosing.
-  + Logged in users can view their favorite restaurants.
-  + Restaurant show page displays count of people who liked the restaurant
+### 6. Favourites (01/31/2019, 1 day)
+  + Logged in users can favourite restaurants of their choosing.
+  + Logged in users can view their favourite restaurants.
   + Adequate styling
   + Smooth, bug-free navigation
   + Adequate and appropriate seeds to demonstrate the feature
