@@ -17,7 +17,7 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + has_many reservations
-+ has_many favorite_restaurants (through favorites)
++ has_many favourite_restaurants (through favourites)
 + has_many owned_restaurants
 + has_many reviews
   
@@ -42,7 +42,7 @@
 | `updated_at`    | datetime      | not null             |
 
 + belongs_to owner, (owner_id references user)
-+ has_many favoriters (through favorites)
++ has_many favouriters (through favorites)
 + has_many reservations
 + has_many reviews
 + logo: ensure_logo method to set a default logo
